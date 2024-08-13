@@ -17,6 +17,11 @@ PULLING SHEIK'S CONTAINER
 ![Screenshot (31)](https://github.com/user-attachments/assets/0dbd2c16-7be0-4d0f-a139-5f2656402be5)
 PUSHING MY CONTAINER
 ![Screenshot (32)](https://github.com/user-attachments/assets/07a704a7-8499-4c14-94f7-3267b9da4fa2)
+RUNNING SHEIK'S CONTAINER IN A LOCAL HOST
+![Screenshot (35)](https://github.com/user-attachments/assets/8944a593-4057-410b-8233-0304c5ab6f82)
+![Screenshot (33)](https://github.com/user-attachments/assets/307eec52-4373-45e4-a6b3-17d0b32ebd75)
+![Screenshot (34)](https://github.com/user-attachments/assets/5676c4f0-6268-4f37-b2ac-4b3c08ee8f80)
+
 
 
 
