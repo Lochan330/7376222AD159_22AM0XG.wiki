@@ -9,6 +9,16 @@ step3 : Docker CLI commands
 ![Screenshot (21)](https://github.com/user-attachments/assets/1b74b317-416f-4999-bafb-da4d00cce01e)<br>
 ![Screenshot (22)](https://github.com/user-attachments/assets/fed608cb-83da-406b-9485-2b3f65b90365)<br>
 ![Screenshot (23)](https://github.com/user-attachments/assets/61dc2b5b-416f-490e-b4fd-1fd220d9898a)
+![Screenshot (25)](https://github.com/user-attachments/assets/0de1c24a-dcbe-4d9d-b49c-990e6dc06fd8)
+![Screenshot (27)](https://github.com/user-attachments/assets/2192093b-84dc-487e-8e5a-4a312a58c984)
+![Screenshot (28)](https://github.com/user-attachments/assets/bce20c1c-c401-484e-b82a-c631e27b9d85)
+![Screenshot (30)](https://github.com/user-attachments/assets/e1afe59b-f9ac-46c0-baac-e6c543d97c21)
+PULLING SHEIK'S CONTAINER
+![Screenshot (31)](https://github.com/user-attachments/assets/0dbd2c16-7be0-4d0f-a139-5f2656402be5)
+PUSHING MY CONTAINER
+![Screenshot (32)](https://github.com/user-attachments/assets/07a704a7-8499-4c14-94f7-3267b9da4fa2)
+
+
 
 
 
